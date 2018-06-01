@@ -16,15 +16,13 @@ If you are a documentation writer, follow the guide of doc team.
 
 4. change "the user" to "you"
 - AS-IS : allows the user to select a value 
-TO-BE : allows you to select a value
+- TO-BE : allows you to select a value
 
 5. according to our checklist we avoid using gerund (ing) in the heading.
 The main reason to avoid usage of gerund in the sentence is that during translation the meaning of the word will change.
-
-AS-IS : ## Adding CircleStepper at CirclePage 
-TO-BE : ## Add CircleStepper in CirclePage
+- AS-IS : ## Adding CircleStepper at CirclePage 
+- TO-BE : ## Add CircleStepper in CirclePage
 
 6. Remove 's
-
-AS-IS : This guide's code example uses WearableUIGallery's TCCircleStackLayout code.
-TO-BE : The code example of this guide uses TCCircleStackLayout.xaml code of WearableUIGallery.
+- AS-IS : This guide's code example uses WearableUIGallery's TCCircleStackLayout code.
+- TO-BE : The code example of this guide uses TCCircleStackLayout.xaml code of WearableUIGallery.
