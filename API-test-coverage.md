@@ -188,6 +188,7 @@ There are no newly defined members in this type.
 | Property    | MenuItem               | BottomButton                   |        |
 | Method      | Void                   | Show( )                        |        |
 | Method      | Void                   | Dismiss( )                     |        |
+| Event       | EventHandler           | BackButtonPressed              |        |
 
 ## PopupEntry
 
@@ -203,6 +204,7 @@ There are no newly defined members in this type.
 | Property    | String                 | Value                          |        |
 | Property    | String                 | GroupName                      |        |
 | Property    | Boolean                | IsSelected                     |        |
+| Event       | EventHandler`1         | Selected                       |        |
 
 ## RotaryEventArgs
 
@@ -284,6 +286,7 @@ There are no newly defined members in this type.
 | Property    | MenuItem               | SecondButton                   |        |
 | Method      | Void                   | Show( )                        |        |
 | Method      | Void                   | Dismiss( )                     |        |
+| Event       | EventHandler           | BackButtonPressed              |        |
 
 ----
 
