@@ -52,10 +52,10 @@ There are no newly defined members in this type.
 | StaticField | BindableProperty       | ActionButtonProperty           |        |
 | StaticField | BindableProperty       | RotaryFocusTargetNameProperty  |        |
 | StaticField | BindableProperty       | RotaryFocusObjectProperty      |        |
-| Property    | IList`1                | CircleSurfaceItems             |        |
-| Property    | ActionButtonItem       | ActionButton                   |        |
+| Property    | IList`1                | CircleSurfaceItems             | Yes    |
+| Property    | ActionButtonItem       | ActionButton                   | Yes    |
 | Property    | IRotaryFocusable       | RotaryFocusObject              |        |
-| Property    | String                 | RotaryFocusTargetName          |        |
+| Property    | String                 | RotaryFocusTargetName          | Yes    |
 
 ## CirclePageNotFoundException
 
