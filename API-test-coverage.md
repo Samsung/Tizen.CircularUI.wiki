@@ -11,8 +11,8 @@
 
 | Category    | Type                   | Name                           | Tested |
 | ----------- | ---------------------- | ------------------------------ | ------ |
-| StaticField | BindableProperty       | DisplayStyleProperty           |        |
-| Property    | CheckDisplayStyle      | DisplayStyle                   |        |
+| StaticField | BindableProperty       | DisplayStyleProperty           | Yes    |
+| Property    | CheckDisplayStyle      | DisplayStyle                   | Yes    |
 
 ## CircleDateTimeSelector
 
@@ -182,13 +182,13 @@ There are no newly defined members in this type.
 | StaticField | BindableProperty       | TitleProperty                  |        |
 | StaticField | BindableProperty       | TextProperty                   |        |
 | StaticField | BindableProperty       | BottomButtonProperty           |        |
-| Property    | Boolean                | IsProgressRunning              |        |
-| Property    | String                 | Title                          |        |
-| Property    | String                 | Text                           |        |
-| Property    | MenuItem               | BottomButton                   |        |
-| Method      | Void                   | Show( )                        |        |
-| Method      | Void                   | Dismiss( )                     |        |
-| Event       | EventHandler           | BackButtonPressed              |        |
+| Property    | Boolean                | IsProgressRunning              | Yes    |
+| Property    | String                 | Title                          | Yes    |
+| Property    | String                 | Text                           | Yes    |
+| Property    | MenuItem               | BottomButton                   | Yes    |
+| Method      | Void                   | Show( )                        | Yes    |
+| Method      | Void                   | Dismiss( )                     | Yes    |
+| Event       | EventHandler           | BackButtonPressed              | Yes    |
 
 ## PopupEntry
 
@@ -198,13 +198,13 @@ There are no newly defined members in this type.
 
 | Category    | Type                   | Name                           | Tested |
 | ----------- | ---------------------- | ------------------------------ | ------ |
-| StaticField | BindableProperty       | ValueProperty                  |        |
-| StaticField | BindableProperty       | IsSelectedProperty             |        |
-| StaticField | BindableProperty       | GroupNameProperty              |        |
-| Property    | String                 | Value                          |        |
-| Property    | String                 | GroupName                      |        |
-| Property    | Boolean                | IsSelected                     |        |
-| Event       | EventHandler`1         | Selected                       |        |
+| StaticField | BindableProperty       | ValueProperty                  | Yes    |
+| StaticField | BindableProperty       | IsSelectedProperty             | Yes    |
+| StaticField | BindableProperty       | GroupNameProperty              | Yes    |
+| Property    | String                 | Value                          | Yes    |
+| Property    | String                 | GroupName                      | Yes    |
+| Property    | Boolean                | IsSelected                     | Yes    |
+| Event       | EventHandler`1         | Selected                       | Yes    |
 
 ## RotaryEventArgs
 
@@ -253,11 +253,11 @@ There are no newly defined members in this type.
 
 | Category    | Type                   | Name                           | Tested |
 | ----------- | ---------------------- | ------------------------------ | ------ |
-| Property    | Int32                  | Duration                       |        |
-| Property    | String                 | Text                           |        |
-| Property    | FileImageSource        | Icon                           |        |
-| Method      | Void                   | Dismiss( )                     |        |
-| Method      | Void                   | Show( )                        |        |
+| Property    | Int32                  | Duration                       | Yes    |
+| Property    | String                 | Text                           | Yes    |
+| Property    | FileImageSource        | Icon                           | Yes    |
+| Method      | Void                   | Dismiss( )                     | N/A    |
+| Method      | Void                   | Show( )                        | N/A    |
 
 ## TwoButtonPage
 
@@ -279,14 +279,14 @@ There are no newly defined members in this type.
 | StaticField | BindableProperty       | TextProperty                   |        |
 | StaticField | BindableProperty       | FirstButtonProperty            |        |
 | StaticField | BindableProperty       | SecondButtonProperty           |        |
-| Property    | View                   | Content                        |        |
-| Property    | String                 | Title                          |        |
-| Property    | String                 | Text                           |        |
-| Property    | MenuItem               | FirstButton                    |        |
-| Property    | MenuItem               | SecondButton                   |        |
-| Method      | Void                   | Show( )                        |        |
-| Method      | Void                   | Dismiss( )                     |        |
-| Event       | EventHandler           | BackButtonPressed              |        |
+| Property    | View                   | Content                        | Yes    |
+| Property    | String                 | Title                          | Yes    |
+| Property    | String                 | Text                           | Yes    |
+| Property    | MenuItem               | FirstButton                    | Yes    |
+| Property    | MenuItem               | SecondButton                   | Yes    |
+| Method      | Void                   | Show( )                        | Yes    |
+| Method      | Void                   | Dismiss( )                     | Yes    |
+| Event       | EventHandler           | BackButtonPressed              | Yes    |
 
 ----
 
