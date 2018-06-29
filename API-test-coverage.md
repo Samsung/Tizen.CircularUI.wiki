@@ -1,46 +1,45 @@
-
 ## ActionButtonItem
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | IsEnableProperty                                               | 0          |
-| StaticField | BindableProperty  | IsVisibleProperty                                              | 0          |
-| Property    | Boolean           | IsEnable                                                       | 2          |
-| Property    | Boolean           | IsVisible                                                      | 2          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | IsEnableProperty                                                      | 0          |
+| StaticField | BindableProperty  | IsVisibleProperty                                                     | 0          |
+| Property    | Boolean           | IsEnable                                                              | 2          |
+| Property    | Boolean           | IsVisible                                                             | 2          |
 
 ## Check
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | DisplayStyleProperty                                           | 3          |
-| Property    | CheckDisplayStyle | DisplayStyle                                                   | 1          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | DisplayStyleProperty                                                  | 3          |
+| Property    | CheckDisplayStyle | DisplayStyle                                                          | 1          |
 
 ## CircleDateTimeSelector
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | MarkerColorProperty                                            | 0          |
-| StaticField | BindableProperty  | ValueTypeProperty                                              | 1          |
-| StaticField | BindableProperty  | DateTimeProperty                                               | 0          |
-| StaticField | BindableProperty  | MaximumDateProperty                                            | 1          |
-| StaticField | BindableProperty  | MinimumDateProperty                                            | 1          |
-| StaticField | BindableProperty  | IsVisibleOfYearProperty                                        | 0          |
-| StaticField | BindableProperty  | IsVisibleOfMonthProperty                                       | 0          |
-| StaticField | BindableProperty  | IsVisibleOfDateProperty                                        | 1          |
-| StaticField | BindableProperty  | IsVisibleOfHourProperty                                        | 0          |
-| StaticField | BindableProperty  | IsVisibleOfMinuteProperty                                      | 0          |
-| StaticField | BindableProperty  | IsVisibleOfAmPmProperty                                        | 0          |
-| Property    | Color             | MarkerColor                                                    | 0          |
-| Property    | DateTimeType      | ValueType                                                      | 0          |
-| Property    | DateTime          | DateTime                                                       | 0          |
-| Property    | DateTime          | MaximumDate                                                    | 0          |
-| Property    | DateTime          | MinimumDate                                                    | 0          |
-| Property    | Boolean           | IsVisibleOfYear                                                | 0          |
-| Property    | Boolean           | IsVisibleOfMonth                                               | 0          |
-| Property    | Boolean           | IsVisibleOfDate                                                | 0          |
-| Property    | Boolean           | IsVisibleOfHour                                                | 0          |
-| Property    | Boolean           | IsVisibleOfMinute                                              | 0          |
-| Property    | Boolean           | IsVisibleOfAmPm                                                | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | MarkerColorProperty                                                   | 0          |
+| StaticField | BindableProperty  | ValueTypeProperty                                                     | 1          |
+| StaticField | BindableProperty  | DateTimeProperty                                                      | 0          |
+| StaticField | BindableProperty  | MaximumDateProperty                                                   | 1          |
+| StaticField | BindableProperty  | MinimumDateProperty                                                   | 1          |
+| StaticField | BindableProperty  | IsVisibleOfYearProperty                                               | 0          |
+| StaticField | BindableProperty  | IsVisibleOfMonthProperty                                              | 0          |
+| StaticField | BindableProperty  | IsVisibleOfDateProperty                                               | 1          |
+| StaticField | BindableProperty  | IsVisibleOfHourProperty                                               | 0          |
+| StaticField | BindableProperty  | IsVisibleOfMinuteProperty                                             | 0          |
+| StaticField | BindableProperty  | IsVisibleOfAmPmProperty                                               | 0          |
+| Property    | Color             | MarkerColor                                                           | 0          |
+| Property    | DateTimeType      | ValueType                                                             | 0          |
+| Property    | DateTime          | DateTime                                                              | 0          |
+| Property    | DateTime          | MaximumDate                                                           | 0          |
+| Property    | DateTime          | MinimumDate                                                           | 0          |
+| Property    | Boolean           | IsVisibleOfYear                                                       | 0          |
+| Property    | Boolean           | IsVisibleOfMonth                                                      | 0          |
+| Property    | Boolean           | IsVisibleOfDate                                                       | 0          |
+| Property    | Boolean           | IsVisibleOfHour                                                       | 0          |
+| Property    | Boolean           | IsVisibleOfMinute                                                     | 0          |
+| Property    | Boolean           | IsVisibleOfAmPm                                                       | 0          |
 
 ## CircleListView
 
@@ -48,14 +47,14 @@ There are no newly defined members in this type.
 
 ## CirclePage
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ActionButtonProperty                                           | 2          |
-| StaticField | BindableProperty  | RotaryFocusObjectProperty                                      | 16         |
-| Property    | IList`1           | CircleSurfaceItems                                             | 10         |
-| Property    | ActionButtonItem  | ActionButton                                                   | 4          |
-| Property    | IRotaryFocusable  | RotaryFocusObject                                              | 31         |
-| Method      | Void              | OnBindingContextChanged( )                                     | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | ActionButtonProperty                                                  | 2          |
+| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 18         |
+| Property    | IList`1           | CircleSurfaceItems                                                    | 10         |
+| Property    | ActionButtonItem  | ActionButton                                                          | 4          |
+| Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 33         |
+| Method      | Void              | OnBindingContextChanged( )                                            | 0          |
 
 ## CirclePageNotFoundException
 
@@ -63,10 +62,10 @@ There are no newly defined members in this type.
 
 ## CircleProgressBarSurfaceItem
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ValueProperty                                                  | 4          |
-| Property    | Double            | Value                                                          | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | ValueProperty                                                         | 4          |
+| Property    | Double            | Value                                                                 | 0          |
 
 ## CircleScrollView
 
@@ -74,147 +73,137 @@ There are no newly defined members in this type.
 
 ## CircleSliderSurfaceItem
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | MinimumProperty                                                | 3          |
-| StaticField | BindableProperty  | MaximumProperty                                                | 3          |
-| StaticField | BindableProperty  | IncrementProperty                                              | 3          |
-| StaticField | BindableProperty  | ValueProperty                                                  | 3          |
-| Property    | Double            | Minimum                                                        | 1          |
-| Property    | Double            | Maximum                                                        | 1          |
-| Property    | Double            | Value                                                          | 2          |
-| Property    | Double            | Increment                                                      | 2          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | MinimumProperty                                                       | 3          |
+| StaticField | BindableProperty  | MaximumProperty                                                       | 3          |
+| StaticField | BindableProperty  | IncrementProperty                                                     | 3          |
+| StaticField | BindableProperty  | ValueProperty                                                         | 3          |
+| Property    | Double            | Minimum                                                               | 1          |
+| Property    | Double            | Maximum                                                               | 1          |
+| Property    | Double            | Value                                                                 | 2          |
+| Property    | Double            | Increment                                                             | 2          |
 
 ## CircleStackLayout
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Method      | Void              | LayoutChildren( Double x Double y Double width Double height ) | 0          |
-| Method      | SizeRequest       | OnMeasure( Double widthConstraint Double heightConstraint )    | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| Method      | Void              | LayoutChildren( Double x Double y Double width Double height )        | 0          |
+| Method      | SizeRequest       | OnMeasure( Double widthConstraint Double heightConstraint )           | 0          |
 
 ## CircleStepper
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | MarkerColorProperty                                            | 10         |
-| StaticField | BindableProperty  | MarkerLineWidthProperty                                        | 2          |
-| StaticField | BindableProperty  | LabelFormatProperty                                            | 1          |
-| Property    | Color             | MarkerColor                                                    | 0          |
-| Property    | Int32             | MarkerLineWidth                                                | 0          |
-| Property    | String            | LabelFormat                                                    | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | MarkerColorProperty                                                   | 10         |
+| StaticField | BindableProperty  | MarkerLineWidthProperty                                               | 3          |
+| StaticField | BindableProperty  | LabelFormatProperty                                                   | 1          |
+| Property    | Color             | MarkerColor                                                           | 3          |
+| Property    | Int32             | MarkerLineWidth                                                       | 2          |
+| Property    | String            | LabelFormat                                                           | 1          |
 
 ## CircleSurfaceEffectBehavior
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | RotaryFocusObjectProperty                                      | 8          |
-| Method      | Void              | OnAttachedTo( Page page )                                      | 0          |
-| Method      | Void              | OnDetachingFrom( Page page )                                   | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 8          |
+| Method      | IRotaryFocusable  | GetRotaryFocusObject( BindableObject obj )                            | 0          |
+| Method      | Void              | SetRotaryFocusObject( BindableObject obj IRotaryFocusable focusable ) | 0          |
+| Method      | Void              | OnAttachedTo( Page page )                                             | 0          |
+| Method      | Void              | OnDetachingFrom( Page page )                                          | 0          |
 
 ## CircleSurfaceItem
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | BackgroundAngleProperty                                        | 0          |
-| StaticField | BindableProperty  | BackgroundAngleOffsetProperty                                  | 0          |
-| StaticField | BindableProperty  | BackgroundColorProperty                                        | 3          |
-| StaticField | BindableProperty  | BackgroundLineWidthProperty                                    | 3          |
-| StaticField | BindableProperty  | BackgroundRadiusProperty                                       | 3          |
-| StaticField | BindableProperty  | BarAngleProperty                                               | 0          |
-| StaticField | BindableProperty  | BarAngleOffsetProperty                                         | 0          |
-| StaticField | BindableProperty  | BarAngleMaximumProperty                                        | 0          |
-| StaticField | BindableProperty  | BarAngleMinimumProperty                                        | 0          |
-| StaticField | BindableProperty  | BarColorProperty                                               | 3          |
-| StaticField | BindableProperty  | BarLineWidthProperty                                           | 3          |
-| StaticField | BindableProperty  | BarRadiusProperty                                              | 3          |
-| StaticField | BindableProperty  | IsVisibleProperty                                              | 3          |
-| StaticField | BindableProperty  | IsEnabledProperty                                              | 0          |
-| Property    | Double            | BackgroundAngle                                                | 2          |
-| Property    | Double            | BackgroundAngleOffset                                          | 2          |
-| Property    | Color             | BackgroundColor                                                | 4          |
-| Property    | Int32             | BackgroundLineWidth                                            | 3          |
-| Property    | Double            | BackgroundRadius                                               | 3          |
-| Property    | Double            | BarAngle                                                       | 0          |
-| Property    | Double            | BarAngleOffset                                                 | 2          |
-| Property    | Double            | BarAngleMaximum                                                | 2          |
-| Property    | Double            | BarAngleMinimum                                                | 2          |
-| Property    | Color             | BarColor                                                       | 4          |
-| Property    | Int32             | BarLineWidth                                                   | 4          |
-| Property    | Double            | BarRadius                                                      | 4          |
-| Property    | Boolean           | IsVisible                                                      | 2          |
-| Property    | Boolean           | IsEnabled                                                      | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | BackgroundAngleProperty                                               | 0          |
+| StaticField | BindableProperty  | BackgroundAngleOffsetProperty                                         | 0          |
+| StaticField | BindableProperty  | BackgroundColorProperty                                               | 3          |
+| StaticField | BindableProperty  | BackgroundLineWidthProperty                                           | 3          |
+| StaticField | BindableProperty  | BackgroundRadiusProperty                                              | 3          |
+| StaticField | BindableProperty  | BarAngleProperty                                                      | 0          |
+| StaticField | BindableProperty  | BarAngleOffsetProperty                                                | 0          |
+| StaticField | BindableProperty  | BarAngleMaximumProperty                                               | 0          |
+| StaticField | BindableProperty  | BarAngleMinimumProperty                                               | 0          |
+| StaticField | BindableProperty  | BarColorProperty                                                      | 3          |
+| StaticField | BindableProperty  | BarLineWidthProperty                                                  | 3          |
+| StaticField | BindableProperty  | BarRadiusProperty                                                     | 3          |
+| StaticField | BindableProperty  | IsVisibleProperty                                                     | 3          |
+| StaticField | BindableProperty  | IsEnabledProperty                                                     | 0          |
+| Property    | Double            | BackgroundAngle                                                       | 2          |
+| Property    | Double            | BackgroundAngleOffset                                                 | 2          |
+| Property    | Color             | BackgroundColor                                                       | 4          |
+| Property    | Int32             | BackgroundLineWidth                                                   | 3          |
+| Property    | Double            | BackgroundRadius                                                      | 3          |
+| Property    | Double            | BarAngle                                                              | 0          |
+| Property    | Double            | BarAngleOffset                                                        | 2          |
+| Property    | Double            | BarAngleMaximum                                                       | 2          |
+| Property    | Double            | BarAngleMinimum                                                       | 2          |
+| Property    | Color             | BarColor                                                              | 4          |
+| Property    | Int32             | BarLineWidth                                                          | 4          |
+| Property    | Double            | BarRadius                                                             | 4          |
+| Property    | Boolean           | IsVisible                                                             | 2          |
+| Property    | Boolean           | IsEnabled                                                             | 0          |
 
 ## CircleToolbarItem
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | SubTextProperty                                                | 7          |
-| Property    | String            | SubText                                                        | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | SubTextProperty                                                       | 7          |
+| Property    | String            | SubText                                                               | 0          |
 
 ## ContextPopupEffectBehavior
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | AcceptTextProperty                                             | 1          |
-| StaticField | BindableProperty  | AcceptCommandProperty                                          | 1          |
-| StaticField | BindableProperty  | AcceptCommandParameterProperty                                 | 0          |
-| StaticField | BindableProperty  | CancelTextProperty                                             | 1          |
-| StaticField | BindableProperty  | CancelCommandProperty                                          | 1          |
-| StaticField | BindableProperty  | CancelCommandParameterProperty                                 | 0          |
-| StaticField | BindableProperty  | VisibilityProperty                                             | 1          |
-| StaticField | BindableProperty  | PositionOptionProperty                                         | 1          |
-| StaticField | BindableProperty  | OffsetProperty                                                 | 0          |
-| Property    | String            | AcceptText                                                     | 0          |
-| Property    | ICommand          | AcceptCommand                                                  | 0          |
-| Property    | Object            | AcceptCommandParameter                                         | 0          |
-| Property    | String            | CancelText                                                     | 0          |
-| Property    | ICommand          | CancelCommand                                                  | 0          |
-| Property    | Object            | CancelCommandParameter                                         | 0          |
-| Property    | Boolean           | Visibility                                                     | 0          |
-| Property    | PositionOption    | PositionOption                                                 | 0          |
-| Property    | Point             | Offset                                                         | 0          |
-| Method      | Void              | OnAttachedTo( View view )                                      | 0          |
-| Method      | Void              | OnDetachingFrom( View view )                                   | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | AcceptTextProperty                                                    | 2          |
+| StaticField | BindableProperty  | AcceptCommandProperty                                                 | 2          |
+| StaticField | BindableProperty  | AcceptCommandParameterProperty                                        | 1          |
+| StaticField | BindableProperty  | CancelTextProperty                                                    | 2          |
+| StaticField | BindableProperty  | CancelCommandProperty                                                 | 2          |
+| StaticField | BindableProperty  | CancelCommandParameterProperty                                        | 1          |
+| StaticField | BindableProperty  | VisibilityProperty                                                    | 2          |
+| StaticField | BindableProperty  | PositionOptionProperty                                                | 2          |
+| StaticField | BindableProperty  | OffsetProperty                                                        | 0          |
+| Property    | String            | AcceptText                                                            | 3          |
+| Property    | ICommand          | AcceptCommand                                                         | 1          |
+| Property    | Object            | AcceptCommandParameter                                                | 2          |
+| Property    | String            | CancelText                                                            | 3          |
+| Property    | ICommand          | CancelCommand                                                         | 1          |
+| Property    | Object            | CancelCommandParameter                                                | 2          |
+| Property    | Boolean           | Visibility                                                            | 6          |
+| Property    | PositionOption    | PositionOption                                                        | 4          |
+| Property    | Point             | Offset                                                                | 6          |
+| Method      | Void              | OnAttachedTo( View view )                                             | 0          |
+| Method      | Void              | OnDetachingFrom( View view )                                          | 0          |
 
 ## ICircleSurfaceItem
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Property    | Boolean           | IsVisible                                                      | 0          |
-
-## IInformationPopup
-
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Property    | Boolean           | IsProgressRunning                                              | 0          |
-| Property    | MenuItem          | BottomButton                                                   | 0          |
-| Property    | String            | Title                                                          | 0          |
-| Property    | String            | Text                                                           | 0          |
-| Method      | Void              | Show( )                                                        | 0          |
-| Method      | Void              | Dismiss( )                                                     | 0          |
-| Event       | EventHandler      | BackButtonPressed                                              | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| Property    | Boolean           | IsVisible                                                             | 0          |
 
 ## IndexPage
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Method      | ContentPage       | CreateDefault( Object item )                                   | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| Method      | ContentPage       | CreateDefault( Object item )                                          | 0          |
 
 ## InformationPopup
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | IsProgressRunningProperty                                      | 0          |
-| StaticField | BindableProperty  | TitleProperty                                                  | 0          |
-| StaticField | BindableProperty  | TextProperty                                                   | 0          |
-| StaticField | BindableProperty  | BottomButtonProperty                                           | 0          |
-| Property    | Boolean           | IsProgressRunning                                              | 1          |
-| Property    | String            | Title                                                          | 2          |
-| Property    | String            | Text                                                           | 9          |
-| Property    | MenuItem          | BottomButton                                                   | 5          |
-| Method      | Void              | Show( )                                                        | 8          |
-| Method      | Void              | Dismiss( )                                                     | 8          |
-| Event       | EventHandler      | BackButtonPressed                                              | 4          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | IsProgressRunningProperty                                             | 0          |
+| StaticField | BindableProperty  | TitleProperty                                                         | 0          |
+| StaticField | BindableProperty  | TextProperty                                                          | 0          |
+| StaticField | BindableProperty  | BottomButtonProperty                                                  | 0          |
+| Property    | Boolean           | IsProgressRunning                                                     | 1          |
+| Property    | String            | Title                                                                 | 2          |
+| Property    | String            | Text                                                                  | 9          |
+| Property    | MenuItem          | BottomButton                                                          | 5          |
+| Method      | Void              | Show( )                                                               | 8          |
+| Method      | Void              | Dismiss( )                                                            | 8          |
+| Event       | EventHandler      | BackButtonPressed                                                     | 4          |
 
 ## IRotaryFocusable
 
@@ -222,32 +211,9 @@ There are no newly defined members in this type.
 
 ## IRotaryEventReceiver
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Method      | Void              | Rotate( RotaryEventArgs args )                                 | 0          |
-
-## IToast
-
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Property    | Int32             | Duration                                                       | 0          |
-| Property    | String            | Text                                                           | 0          |
-| Property    | FileImageSource   | Icon                                                           | 0          |
-| Method      | Void              | Show( )                                                        | 0          |
-| Method      | Void              | Dismiss( )                                                     | 0          |
-
-## ITwoButtonPopup
-
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Property    | View              | Content                                                        | 0          |
-| Property    | MenuItem          | FirstButton                                                    | 0          |
-| Property    | MenuItem          | SecondButton                                                   | 0          |
-| Property    | String            | Title                                                          | 0          |
-| Property    | String            | Text                                                           | 0          |
-| Method      | Void              | Show( )                                                        | 0          |
-| Method      | Void              | Dismiss( )                                                     | 0          |
-| Event       | EventHandler      | BackButtonPressed                                              | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| Method      | Void              | Rotate( RotaryEventArgs args )                                        | 0          |
 
 ## PopupEntry
 
@@ -255,72 +221,64 @@ There are no newly defined members in this type.
 
 ## Radio
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ValueProperty                                                  | 7          |
-| StaticField | BindableProperty  | IsSelectedProperty                                             | 7          |
-| StaticField | BindableProperty  | GroupNameProperty                                              | 7          |
-| Property    | String            | Value                                                          | 2          |
-| Property    | String            | GroupName                                                      | 2          |
-| Property    | Boolean           | IsSelected                                                     | 2          |
-| Event       | EventHandler`1    | Selected                                                       | 7          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | ValueProperty                                                         | 7          |
+| StaticField | BindableProperty  | IsSelectedProperty                                                    | 7          |
+| StaticField | BindableProperty  | GroupNameProperty                                                     | 7          |
+| Property    | String            | Value                                                                 | 2          |
+| Property    | String            | GroupName                                                             | 2          |
+| Property    | Boolean           | IsSelected                                                            | 2          |
+| Event       | EventHandler`1    | Selected                                                              | 7          |
 
 ## RotaryEventArgs
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Property    | Boolean           | IsClockwise                                                    | 3          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| Property    | Boolean           | IsClockwise                                                           | 3          |
 
 ## SelectedEventArgs
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Property    | Boolean           | Value                                                          | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| Property    | Boolean           | Value                                                                 | 0          |
 
 ## Toast
 
-There are no newly defined members in this type.
-
-## ToastProxy
-
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| Property    | Int32             | Duration                                                       | 0          |
-| Property    | String            | Text                                                           | 0          |
-| Property    | FileImageSource   | Icon                                                           | 0          |
-| Method      | Void              | Dismiss( )                                                     | 0          |
-| Method      | Void              | Show( )                                                        | 0          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| Method      | Void              | DisplayText( String text Int32 duration )                             | 2          |
+| Method      | Void              | DisplayIconText( String text FileImageSource icon Int32 duration )    | 3          |
 
 ## TwoButtonPage
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | FirstButtonProperty                                            | 2          |
-| StaticField | BindableProperty  | SecondButtonProperty                                           | 2          |
-| StaticField | BindableProperty  | OverlapProperty                                                | 0          |
-| Property    | Boolean           | Overlap                                                        | 2          |
-| Property    | MenuItem          | FirstButton                                                    | 3          |
-| Property    | MenuItem          | SecondButton                                                   | 3          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | FirstButtonProperty                                                   | 2          |
+| StaticField | BindableProperty  | SecondButtonProperty                                                  | 2          |
+| StaticField | BindableProperty  | OverlapProperty                                                       | 0          |
+| Property    | Boolean           | Overlap                                                               | 2          |
+| Property    | MenuItem          | FirstButton                                                           | 3          |
+| Property    | MenuItem          | SecondButton                                                          | 3          |
 
 ## TwoButtonPopup
 
-| Category    | Type              | Name                                                           | References |
-| ----------- | ----------------- | -------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ContentProperty                                                | 0          |
-| StaticField | BindableProperty  | TitleProperty                                                  | 0          |
-| StaticField | BindableProperty  | TextProperty                                                   | 0          |
-| StaticField | BindableProperty  | FirstButtonProperty                                            | 0          |
-| StaticField | BindableProperty  | SecondButtonProperty                                           | 0          |
-| Property    | View              | Content                                                        | 1          |
-| Property    | String            | Title                                                          | 2          |
-| Property    | String            | Text                                                           | 1          |
-| Property    | MenuItem          | FirstButton                                                    | 9          |
-| Property    | MenuItem          | SecondButton                                                   | 9          |
-| Method      | Void              | Show( )                                                        | 7          |
-| Method      | Void              | Dismiss( )                                                     | 10         |
-| Event       | EventHandler      | BackButtonPressed                                              | 2          |
+| Category    | Type              | Name                                                                  | References |
+| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
+| StaticField | BindableProperty  | ContentProperty                                                       | 0          |
+| StaticField | BindableProperty  | TitleProperty                                                         | 0          |
+| StaticField | BindableProperty  | TextProperty                                                          | 0          |
+| StaticField | BindableProperty  | FirstButtonProperty                                                   | 0          |
+| StaticField | BindableProperty  | SecondButtonProperty                                                  | 0          |
+| Property    | View              | Content                                                               | 1          |
+| Property    | String            | Title                                                                 | 2          |
+| Property    | String            | Text                                                                  | 1          |
+| Property    | MenuItem          | FirstButton                                                           | 9          |
+| Property    | MenuItem          | SecondButton                                                          | 9          |
+| Method      | Void              | Show( )                                                               | 7          |
+| Method      | Void              | Dismiss( )                                                            | 10         |
+| Event       | EventHandler      | BackButtonPressed                                                     | 2          |
 ----
-
 ## API Cross references
 
 ### ActionButtonItem.IsEnable
@@ -366,6 +324,8 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleStepper4 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleStepperList / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleSurfaceItemList / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioListView / Void InitializeComponent()
@@ -399,9 +359,9 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleStepper / Void OnFocusedMm(System.Object, Xamarin.Forms.ValueChangedEventArgs)
  - WearableUIGallery.TC.TCCircleStepper / Void OnFocusedSec(System.Object, Xamarin.Forms.ValueChangedEventArgs)
  - WearableUIGallery.TC.TCCircleStepper / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedHr(System.Object, Xamarin.Forms.ValueChangedEventArgs)
- - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedMm(System.Object, Xamarin.Forms.ValueChangedEventArgs)
- - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedSec(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT1(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT2(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT3(System.Object, Xamarin.Forms.ValueChangedEventArgs)
  - WearableUIGallery.TC.TCCircleStepper2 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleStepper3 / Void OnFocusedHr(System.Object, Xamarin.Forms.ValueChangedEventArgs)
  - WearableUIGallery.TC.TCCircleStepper3 / Void OnFocusedMm(System.Object, Xamarin.Forms.ValueChangedEventArgs)
@@ -414,6 +374,8 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void OnClick(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void OnClick(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioListView / Void InitializeComponent()
@@ -477,11 +439,24 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleStepper4 / Void InitializeComponent()
 
 ### CircleStepper.MarkerLineWidthProperty
- - WearableUIGallery.TC.TCCircleStepper2 / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleStepper2 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleStepper / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleStepper / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleStepper / Void InitializeComponent()
 
 ### CircleStepper.LabelFormatProperty
  - WearableUIGallery.TC.TCCircleStepper4 / Void InitializeComponent()
+
+### CircleStepper.MarkerColor
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT1(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT2(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT3(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+
+### CircleStepper.MarkerLineWidth
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT2(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT3(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+
+### CircleStepper.LabelFormat
+ - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT3(System.Object, Xamarin.Forms.ValueChangedEventArgs)
 
 ### CircleSurfaceEffectBehavior.RotaryFocusObjectProperty
  - WearableUIGallery.TC.TCInformationPopup / Void InitializeComponent()
@@ -596,22 +571,80 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.AcceptTextProperty
- - WearableUIGallery.TC.TCConfirm / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.AcceptCommandProperty
- - WearableUIGallery.TC.TCConfirm / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+
+### ContextPopupEffectBehavior.AcceptCommandParameterProperty
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.CancelTextProperty
- - WearableUIGallery.TC.TCConfirm / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.CancelCommandProperty
- - WearableUIGallery.TC.TCConfirm / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+
+### ContextPopupEffectBehavior.CancelCommandParameterProperty
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.VisibilityProperty
- - WearableUIGallery.TC.TCConfirm / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.PositionOptionProperty
- - WearableUIGallery.TC.TCConfirm / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+
+### ContextPopupEffectBehavior.AcceptText
+ - WearableUIGallery.TC.TCCtxPopup1 / Void <.ctor>b__0_0()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_0()
+ - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+
+### ContextPopupEffectBehavior.AcceptCommand
+ - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+
+### ContextPopupEffectBehavior.AcceptCommandParameter
+ - WearableUIGallery.TC.TCCtxPopup2 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_0()
+
+### ContextPopupEffectBehavior.CancelText
+ - WearableUIGallery.TC.<>c__DisplayClass0_0 / Void <.ctor>b__1()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_1()
+ - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+
+### ContextPopupEffectBehavior.CancelCommand
+ - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+
+### ContextPopupEffectBehavior.CancelCommandParameter
+ - WearableUIGallery.TC.TCCtxPopup2 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_1()
+
+### ContextPopupEffectBehavior.Visibility
+ - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+
+### ContextPopupEffectBehavior.PositionOption
+ - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void <.ctor>b__0_0()
+ - WearableUIGallery.TC.<>c__DisplayClass0_0 / Void <.ctor>b__1()
+ - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+
+### ContextPopupEffectBehavior.Offset
+ - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.<>c__DisplayClass0_0 / Void <.ctor>b__1()
 
 ### InformationPopup.IsProgressRunning
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
@@ -664,22 +697,8 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
  - WearableUIGallery.TC.TCPerformance / Void .ctor()
 
-### Movement.HourHandProperty
- - WearableUIGallery.TC.TCMovement / Void InitializeComponent()
-
-### Movement.MinuteHandProperty
- - WearableUIGallery.TC.TCMovement / Void InitializeComponent()
-
-### Movement.SecondHandProperty
- - WearableUIGallery.TC.TCMovement / Void InitializeComponent()
-
-### Movement.ShaftPositionProperty
- - WearableUIGallery.TC.TCMovement / Void InitializeComponent()
- - WearableUIGallery.TC.TCMovement / Void InitializeComponent()
- - WearableUIGallery.TC.TCMovement / Void InitializeComponent()
-
 ### Radio.ValueProperty
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_12 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -688,7 +707,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
 
 ### Radio.IsSelectedProperty
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_12 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -697,7 +716,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
 
 ### Radio.GroupNameProperty
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_12 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -718,7 +737,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRadioStackLayout / Void OnSelected(System.Object, Tizen.Wearable.CircularUI.Forms.SelectedEventArgs)
 
 ### Radio.Selected
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_12 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -730,6 +749,15 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
  - WearableUIGallery.TC.RotaryFocusImage / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
  - WearableUIGallery.TC.RotaryFocusProxy / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
+
+### Toast.DisplayText( String text Int32 duration )
+ - WearableUIGallery.TC.TCToast / Void OnButton1Clicked(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCToast / Void OnButton2Clicked(System.Object, System.EventArgs)
+
+### Toast.DisplayIconText( String text FileImageSource icon Int32 duration )
+ - WearableUIGallery.TC.TCToast / Void OnButton3Clicked(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCToast / Void OnButton4Clicked(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCToast / Void OnButton5Clicked(System.Object, System.EventArgs)
 
 ### TwoButtonPage.FirstButtonProperty
  - WearableUIGallery.TC.TCListAppender / Void InitializeComponent()
