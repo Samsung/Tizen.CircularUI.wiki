@@ -1,3 +1,5 @@
+public API has used 96 / 173
+
 ## ActionButtonItem
 
 | Category    | Type              | Name                                                                  | References |
@@ -177,12 +179,6 @@ There are no newly defined members in this type.
 | Method      | Void              | OnAttachedTo( View view )                                             | 0          |
 | Method      | Void              | OnDetachingFrom( View view )                                          | 0          |
 
-## ICircleSurfaceItem
-
-| Category    | Type              | Name                                                                  | References |
-| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| Property    | Boolean           | IsVisible                                                             | 0          |
-
 ## IndexPage
 
 | Category    | Type              | Name                                                                  | References |
@@ -204,16 +200,6 @@ There are no newly defined members in this type.
 | Method      | Void              | Show( )                                                               | 8          |
 | Method      | Void              | Dismiss( )                                                            | 8          |
 | Event       | EventHandler      | BackButtonPressed                                                     | 4          |
-
-## IRotaryFocusable
-
-There are no newly defined members in this type.
-
-## IRotaryEventReceiver
-
-| Category    | Type              | Name                                                                  | References |
-| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| Method      | Void              | Rotate( RotaryEventArgs args )                                        | 0          |
 
 ## PopupEntry
 
@@ -279,6 +265,7 @@ There are no newly defined members in this type.
 | Method      | Void              | Dismiss( )                                                            | 10         |
 | Event       | EventHandler      | BackButtonPressed                                                     | 2          |
 ----
+
 ## API Cross references
 
 ### ActionButtonItem.IsEnable
@@ -842,3 +829,4 @@ There are no newly defined members in this type.
 ----
 
 This document was created at https://github.com/idkiller/UsageRateTool.git
+ 
