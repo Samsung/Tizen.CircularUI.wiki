@@ -1,4 +1,4 @@
-public API has used 104 / 173
+public API has used 117 / 173
 
 ## ActionButtonItem
 
@@ -52,10 +52,10 @@ There are no newly defined members in this type.
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | ActionButtonProperty                                                  | 2          |
-| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 18         |
-| Property    | IList`1           | CircleSurfaceItems                                                    | 11         |
+| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 20         |
+| Property    | IList`1           | CircleSurfaceItems                                                    | 12         |
 | Property    | ActionButtonItem  | ActionButton                                                          | 4          |
-| Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 33         |
+| Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 35         |
 | Method      | Void              | OnBindingContextChanged( )                                            | 0          |
 
 ## CirclePageNotFoundException
@@ -77,13 +77,13 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | MinimumProperty                                                       | 3          |
-| StaticField | BindableProperty  | MaximumProperty                                                       | 3          |
-| StaticField | BindableProperty  | IncrementProperty                                                     | 3          |
+| StaticField | BindableProperty  | MinimumProperty                                                       | 4          |
+| StaticField | BindableProperty  | MaximumProperty                                                       | 4          |
+| StaticField | BindableProperty  | IncrementProperty                                                     | 4          |
 | StaticField | BindableProperty  | ValueProperty                                                         | 3          |
 | Property    | Double            | Minimum                                                               | 1          |
 | Property    | Double            | Maximum                                                               | 1          |
-| Property    | Double            | Value                                                                 | 2          |
+| Property    | Double            | Value                                                                 | 3          |
 | Property    | Double            | Increment                                                             | 2          |
 
 ## CircleStackLayout
@@ -118,26 +118,26 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | BackgroundAngleProperty                                               | 0          |
-| StaticField | BindableProperty  | BackgroundAngleOffsetProperty                                         | 0          |
-| StaticField | BindableProperty  | BackgroundColorProperty                                               | 4          |
-| StaticField | BindableProperty  | BackgroundLineWidthProperty                                           | 4          |
-| StaticField | BindableProperty  | BackgroundRadiusProperty                                              | 4          |
-| StaticField | BindableProperty  | BarAngleProperty                                                      | 0          |
-| StaticField | BindableProperty  | BarAngleOffsetProperty                                                | 0          |
-| StaticField | BindableProperty  | BarAngleMaximumProperty                                               | 0          |
-| StaticField | BindableProperty  | BarAngleMinimumProperty                                               | 0          |
-| StaticField | BindableProperty  | BarColorProperty                                                      | 4          |
-| StaticField | BindableProperty  | BarLineWidthProperty                                                  | 4          |
-| StaticField | BindableProperty  | BarRadiusProperty                                                     | 4          |
+| StaticField | BindableProperty  | BackgroundAngleProperty                                               | 1          |
+| StaticField | BindableProperty  | BackgroundAngleOffsetProperty                                         | 1          |
+| StaticField | BindableProperty  | BackgroundColorProperty                                               | 5          |
+| StaticField | BindableProperty  | BackgroundLineWidthProperty                                           | 5          |
+| StaticField | BindableProperty  | BackgroundRadiusProperty                                              | 5          |
+| StaticField | BindableProperty  | BarAngleProperty                                                      | 1          |
+| StaticField | BindableProperty  | BarAngleOffsetProperty                                                | 1          |
+| StaticField | BindableProperty  | BarAngleMaximumProperty                                               | 1          |
+| StaticField | BindableProperty  | BarAngleMinimumProperty                                               | 1          |
+| StaticField | BindableProperty  | BarColorProperty                                                      | 5          |
+| StaticField | BindableProperty  | BarLineWidthProperty                                                  | 5          |
+| StaticField | BindableProperty  | BarRadiusProperty                                                     | 5          |
 | StaticField | BindableProperty  | IsVisibleProperty                                                     | 4          |
-| StaticField | BindableProperty  | IsEnabledProperty                                                     | 0          |
+| StaticField | BindableProperty  | IsEnabledProperty                                                     | 1          |
 | Property    | Double            | BackgroundAngle                                                       | 2          |
 | Property    | Double            | BackgroundAngleOffset                                                 | 2          |
 | Property    | Color             | BackgroundColor                                                       | 4          |
 | Property    | Int32             | BackgroundLineWidth                                                   | 3          |
 | Property    | Double            | BackgroundRadius                                                      | 3          |
-| Property    | Double            | BarAngle                                                              | 0          |
+| Property    | Double            | BarAngle                                                              | 1          |
 | Property    | Double            | BarAngleOffset                                                        | 2          |
 | Property    | Double            | BarAngleMaximum                                                       | 2          |
 | Property    | Double            | BarAngleMinimum                                                       | 2          |
@@ -145,7 +145,7 @@ There are no newly defined members in this type.
 | Property    | Int32             | BarLineWidth                                                          | 4          |
 | Property    | Double            | BarRadius                                                             | 4          |
 | Property    | Boolean           | IsVisible                                                             | 2          |
-| Property    | Boolean           | IsEnabled                                                             | 0          |
+| Property    | Boolean           | IsEnabled                                                             | 2          |
 
 ## CircleToolbarItem
 
@@ -164,18 +164,18 @@ There are no newly defined members in this type.
 | StaticField | BindableProperty  | CancelTextProperty                                                    | 2          |
 | StaticField | BindableProperty  | CancelCommandProperty                                                 | 2          |
 | StaticField | BindableProperty  | CancelCommandParameterProperty                                        | 1          |
-| StaticField | BindableProperty  | VisibilityProperty                                                    | 2          |
+| StaticField | BindableProperty  | VisibilityProperty                                                    | 3          |
 | StaticField | BindableProperty  | PositionOptionProperty                                                | 2          |
-| StaticField | BindableProperty  | OffsetProperty                                                        | 0          |
-| Property    | String            | AcceptText                                                            | 3          |
+| StaticField | BindableProperty  | OffsetProperty                                                        | 1          |
+| Property    | String            | AcceptText                                                            | 1          |
 | Property    | ICommand          | AcceptCommand                                                         | 1          |
 | Property    | Object            | AcceptCommandParameter                                                | 2          |
-| Property    | String            | CancelText                                                            | 3          |
+| Property    | String            | CancelText                                                            | 1          |
 | Property    | ICommand          | CancelCommand                                                         | 1          |
 | Property    | Object            | CancelCommandParameter                                                | 2          |
-| Property    | Boolean           | Visibility                                                            | 6          |
-| Property    | PositionOption    | PositionOption                                                        | 4          |
-| Property    | Point             | Offset                                                                | 6          |
+| Property    | Boolean           | Visibility                                                            | 2          |
+| Property    | PositionOption    | PositionOption                                                        | 9          |
+| Property    | Point             | Offset                                                                | 4          |
 | Method      | Void              | OnAttachedTo( View view )                                             | 0          |
 | Method      | Void              | OnDetachingFrom( View view )                                          | 0          |
 
@@ -252,15 +252,15 @@ There are no newly defined members in this type.
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | ContentProperty                                                       | 0          |
-| StaticField | BindableProperty  | TitleProperty                                                         | 0          |
-| StaticField | BindableProperty  | TextProperty                                                          | 0          |
-| StaticField | BindableProperty  | FirstButtonProperty                                                   | 0          |
-| StaticField | BindableProperty  | SecondButtonProperty                                                  | 0          |
+| StaticField | BindableProperty  | TitleProperty                                                         | 1          |
+| StaticField | BindableProperty  | TextProperty                                                          | 1          |
+| StaticField | BindableProperty  | FirstButtonProperty                                                   | 1          |
+| StaticField | BindableProperty  | SecondButtonProperty                                                  | 1          |
 | Property    | View              | Content                                                               | 1          |
-| Property    | String            | Title                                                                 | 2          |
-| Property    | String            | Text                                                                  | 1          |
-| Property    | MenuItem          | FirstButton                                                           | 9          |
-| Property    | MenuItem          | SecondButton                                                          | 9          |
+| Property    | String            | Title                                                                 | 1          |
+| Property    | String            | Text                                                                  | 0          |
+| Property    | MenuItem          | FirstButton                                                           | 8          |
+| Property    | MenuItem          | SecondButton                                                          | 8          |
 | Method      | Void              | Show( )                                                               | 7          |
 | Method      | Void              | Dismiss( )                                                            | 10         |
 | Event       | EventHandler      | BackButtonPressed                                                     | 2          |
@@ -309,6 +309,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleListView / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleScroller / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleStepper / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleStepper2 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleStepper3 / Void InitializeComponent()
@@ -316,6 +317,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleStepperList / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleSurfaceItemList / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup3 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
@@ -329,12 +331,13 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CirclePage.ActionButton
@@ -347,6 +350,10 @@ There are no newly defined members in this type.
  - WearableUIGallery.App / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleListView / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleScroller / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void OnClick(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void OnClick(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
  - WearableUIGallery.TC.TCCircleStepper / Void OnFocusedHr(System.Object, Xamarin.Forms.ValueChangedEventArgs)
  - WearableUIGallery.TC.TCCircleStepper / Void OnFocusedMm(System.Object, Xamarin.Forms.ValueChangedEventArgs)
  - WearableUIGallery.TC.TCCircleStepper / Void OnFocusedSec(System.Object, Xamarin.Forms.ValueChangedEventArgs)
@@ -363,10 +370,8 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleStepper4 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleStepperList / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleSurfaceItemList / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup3 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
@@ -381,30 +386,33 @@ There are no newly defined members in this type.
 ### CircleProgressBarSurfaceItem.ValueProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
 
 ### CircleProgressBarSurfaceItem.Value
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void .ctor()
 
 ### CircleSliderSurfaceItem.MinimumProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSliderSurfaceItem.MaximumProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSliderSurfaceItem.IncrementProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSliderSurfaceItem.ValueProperty
@@ -413,18 +421,19 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSliderSurfaceItem.Minimum
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSliderSurfaceItem.Maximum
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSliderSurfaceItem.Value
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void OnClick(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSliderSurfaceItem.Increment
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleStepper.MarkerColorProperty
  - WearableUIGallery.TC.TCCircleStepper / Void InitializeComponent()
@@ -468,105 +477,139 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPopup / Void InitializeComponent()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void InitializeComponent()
 
+### CircleSurfaceItem.BackgroundAngleProperty
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+
+### CircleSurfaceItem.BackgroundAngleOffsetProperty
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+
 ### CircleSurfaceItem.BackgroundColorProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BackgroundLineWidthProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BackgroundRadiusProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
+
+### CircleSurfaceItem.BarAngleProperty
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+
+### CircleSurfaceItem.BarAngleOffsetProperty
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+
+### CircleSurfaceItem.BarAngleMaximumProperty
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+
+### CircleSurfaceItem.BarAngleMinimumProperty
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
 
 ### CircleSurfaceItem.BarColorProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BarLineWidthProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BarRadiusProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.IsVisibleProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
- - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+
+### CircleSurfaceItem.IsEnabledProperty
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
 
 ### CircleSurfaceItem.BackgroundAngle
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSurfaceItem.BackgroundAngleOffset
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSurfaceItem.BackgroundColor
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
 
 ### CircleSurfaceItem.BackgroundLineWidth
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSurfaceItem.BackgroundRadius
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+
+### CircleSurfaceItem.BarAngle
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void OnClick(System.Object, System.EventArgs)
 
 ### CircleSurfaceItem.BarAngleOffset
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSurfaceItem.BarAngleMaximum
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSurfaceItem.BarAngleMinimum
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
 
 ### CircleSurfaceItem.BarColor
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
 
 ### CircleSurfaceItem.BarLineWidth
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
 
 ### CircleSurfaceItem.BarRadius
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
- - WearableUIGallery.TC.TCCircleSurfaceItems3 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
 
 ### CircleSurfaceItem.IsVisible
- - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
+
+### CircleSurfaceItem.IsEnabled
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void OnClick(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void OnClick(System.Object, System.EventArgs)
 
 ### CircleToolbarItem.SubTextProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
@@ -605,56 +648,55 @@ There are no newly defined members in this type.
 ### ContextPopupEffectBehavior.VisibilityProperty
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
 
 ### ContextPopupEffectBehavior.PositionOptionProperty
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
+### ContextPopupEffectBehavior.OffsetProperty
+ - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+
 ### ContextPopupEffectBehavior.AcceptText
- - WearableUIGallery.TC.TCCtxPopup1 / Void <.ctor>b__0_0()
- - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_0()
- - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
 
 ### ContextPopupEffectBehavior.AcceptCommand
- - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
 
 ### ContextPopupEffectBehavior.AcceptCommandParameter
- - WearableUIGallery.TC.TCCtxPopup2 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_0()
  - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_0()
 
 ### ContextPopupEffectBehavior.CancelText
- - WearableUIGallery.TC.<>c__DisplayClass0_0 / Void <.ctor>b__1()
- - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_1()
- - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
 
 ### ContextPopupEffectBehavior.CancelCommand
- - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
 
 ### ContextPopupEffectBehavior.CancelCommandParameter
- - WearableUIGallery.TC.TCCtxPopup2 / Void UpdateDescription()
+ - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_1()
  - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_1()
 
 ### ContextPopupEffectBehavior.Visibility
- - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
- - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickVisibility(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.PositionOption
- - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
- - WearableUIGallery.TC.TCCtxPopup1 / Void <.ctor>b__0_0()
- - WearableUIGallery.TC.<>c__DisplayClass0_0 / Void <.ctor>b__1()
- - WearableUIGallery.TC.TCCtxPopup3 / Void OnClickAttach(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
 
 ### ContextPopupEffectBehavior.Offset
- - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
- - WearableUIGallery.TC.TCCtxPopup1 / Void UpdateDescription()
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
- - WearableUIGallery.TC.<>c__DisplayClass0_0 / Void <.ctor>b__1()
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
 
 ### InformationPopup.IsProgressRunningProperty
  - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
@@ -807,14 +849,22 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPage / Void OnRemove2(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPage / Void OnRemove2(System.Object, System.EventArgs)
 
+### TwoButtonPopup.TitleProperty
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+
+### TwoButtonPopup.TextProperty
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+
+### TwoButtonPopup.FirstButtonProperty
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+
+### TwoButtonPopup.SecondButtonProperty
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+
 ### TwoButtonPopup.Content
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.Title
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
-
-### TwoButtonPopup.Text
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.FirstButton
@@ -826,7 +876,6 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightJpgIconClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.SecondButton
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnTwoButtonTextClicked(System.Object, System.EventArgs)
@@ -835,7 +884,6 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnLeftNoIconClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightNoIconClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightJpgIconClicked(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
