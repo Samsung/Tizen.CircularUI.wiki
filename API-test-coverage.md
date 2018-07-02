@@ -1,13 +1,13 @@
-public API has used 96 / 173
+public API has used 104 / 173
 
 ## ActionButtonItem
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | IsEnableProperty                                                      | 0          |
-| StaticField | BindableProperty  | IsVisibleProperty                                                     | 0          |
-| Property    | Boolean           | IsEnable                                                              | 2          |
-| Property    | Boolean           | IsVisible                                                             | 2          |
+| StaticField | BindableProperty  | IsEnableProperty                                                      | 1          |
+| StaticField | BindableProperty  | IsVisibleProperty                                                     | 1          |
+| Property    | Boolean           | IsEnable                                                              | 1          |
+| Property    | Boolean           | IsVisible                                                             | 1          |
 
 ## Check
 
@@ -53,7 +53,7 @@ There are no newly defined members in this type.
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | ActionButtonProperty                                                  | 2          |
 | StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 18         |
-| Property    | IList`1           | CircleSurfaceItems                                                    | 10         |
+| Property    | IList`1           | CircleSurfaceItems                                                    | 11         |
 | Property    | ActionButtonItem  | ActionButton                                                          | 4          |
 | Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 33         |
 | Method      | Void              | OnBindingContextChanged( )                                            | 0          |
@@ -66,8 +66,8 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ValueProperty                                                         | 4          |
-| Property    | Double            | Value                                                                 | 0          |
+| StaticField | BindableProperty  | ValueProperty                                                         | 5          |
+| Property    | Double            | Value                                                                 | 5          |
 
 ## CircleScrollView
 
@@ -120,17 +120,17 @@ There are no newly defined members in this type.
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | BackgroundAngleProperty                                               | 0          |
 | StaticField | BindableProperty  | BackgroundAngleOffsetProperty                                         | 0          |
-| StaticField | BindableProperty  | BackgroundColorProperty                                               | 3          |
-| StaticField | BindableProperty  | BackgroundLineWidthProperty                                           | 3          |
-| StaticField | BindableProperty  | BackgroundRadiusProperty                                              | 3          |
+| StaticField | BindableProperty  | BackgroundColorProperty                                               | 4          |
+| StaticField | BindableProperty  | BackgroundLineWidthProperty                                           | 4          |
+| StaticField | BindableProperty  | BackgroundRadiusProperty                                              | 4          |
 | StaticField | BindableProperty  | BarAngleProperty                                                      | 0          |
 | StaticField | BindableProperty  | BarAngleOffsetProperty                                                | 0          |
 | StaticField | BindableProperty  | BarAngleMaximumProperty                                               | 0          |
 | StaticField | BindableProperty  | BarAngleMinimumProperty                                               | 0          |
-| StaticField | BindableProperty  | BarColorProperty                                                      | 3          |
-| StaticField | BindableProperty  | BarLineWidthProperty                                                  | 3          |
-| StaticField | BindableProperty  | BarRadiusProperty                                                     | 3          |
-| StaticField | BindableProperty  | IsVisibleProperty                                                     | 3          |
+| StaticField | BindableProperty  | BarColorProperty                                                      | 4          |
+| StaticField | BindableProperty  | BarLineWidthProperty                                                  | 4          |
+| StaticField | BindableProperty  | BarRadiusProperty                                                     | 4          |
+| StaticField | BindableProperty  | IsVisibleProperty                                                     | 4          |
 | StaticField | BindableProperty  | IsEnabledProperty                                                     | 0          |
 | Property    | Double            | BackgroundAngle                                                       | 2          |
 | Property    | Double            | BackgroundAngleOffset                                                 | 2          |
@@ -152,7 +152,7 @@ There are no newly defined members in this type.
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | SubTextProperty                                                       | 7          |
-| Property    | String            | SubText                                                               | 0          |
+| Property    | String            | SubText                                                               | 1          |
 
 ## ContextPopupEffectBehavior
 
@@ -189,14 +189,14 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | IsProgressRunningProperty                                             | 0          |
-| StaticField | BindableProperty  | TitleProperty                                                         | 0          |
-| StaticField | BindableProperty  | TextProperty                                                          | 0          |
-| StaticField | BindableProperty  | BottomButtonProperty                                                  | 0          |
-| Property    | Boolean           | IsProgressRunning                                                     | 1          |
-| Property    | String            | Title                                                                 | 2          |
-| Property    | String            | Text                                                                  | 9          |
-| Property    | MenuItem          | BottomButton                                                          | 5          |
+| StaticField | BindableProperty  | IsProgressRunningProperty                                             | 1          |
+| StaticField | BindableProperty  | TitleProperty                                                         | 1          |
+| StaticField | BindableProperty  | TextProperty                                                          | 1          |
+| StaticField | BindableProperty  | BottomButtonProperty                                                  | 1          |
+| Property    | Boolean           | IsProgressRunning                                                     | 2          |
+| Property    | String            | Title                                                                 | 3          |
+| Property    | String            | Text                                                                  | 10         |
+| Property    | MenuItem          | BottomButton                                                          | 6          |
 | Method      | Void              | Show( )                                                               | 8          |
 | Method      | Void              | Dismiss( )                                                            | 8          |
 | Event       | EventHandler      | BackButtonPressed                                                     | 4          |
@@ -268,12 +268,16 @@ There are no newly defined members in this type.
 
 ## API Cross references
 
-### ActionButtonItem.IsEnable
+### ActionButtonItem.IsEnableProperty
  - WearableUIGallery.TC.TCActionButton / Void OnClickEnable(System.Object, System.EventArgs)
+
+### ActionButtonItem.IsVisibleProperty
+ - WearableUIGallery.TC.TCActionButton / Void OnClickVisible(System.Object, System.EventArgs)
+
+### ActionButtonItem.IsEnable
  - WearableUIGallery.TC.TCActionButton / Void OnClickEnable(System.Object, System.EventArgs)
 
 ### ActionButtonItem.IsVisible
- - WearableUIGallery.TC.TCActionButton / Void OnClickVisible(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCActionButton / Void OnClickVisible(System.Object, System.EventArgs)
 
 ### Check.DisplayStyleProperty
@@ -325,6 +329,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
@@ -376,8 +381,16 @@ There are no newly defined members in this type.
 ### CircleProgressBarSurfaceItem.ValueProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleSurfaceItems1 / Void OnClick(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
+
+### CircleProgressBarSurfaceItem.Value
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Boolean <OnAppearing>b__3_0()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void .ctor()
 
 ### CircleSliderSurfaceItem.MinimumProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
@@ -458,37 +471,44 @@ There are no newly defined members in this type.
 ### CircleSurfaceItem.BackgroundColorProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BackgroundLineWidthProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BackgroundRadiusProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BarColorProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BarLineWidthProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.BarRadiusProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
 
 ### CircleSurfaceItem.IsVisibleProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem / Void InitializeComponent()
 
 ### CircleSurfaceItem.BackgroundAngle
  - WearableUIGallery.TC.TCCircleSurfaceItems2 / Void .ctor()
@@ -556,6 +576,9 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+
+### CircleToolbarItem.SubText
+ - WearableUIGallery.TC.TCCirclePage / Void .ctor()
 
 ### ContextPopupEffectBehavior.AcceptTextProperty
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
@@ -633,10 +656,24 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
  - WearableUIGallery.TC.<>c__DisplayClass0_0 / Void <.ctor>b__1()
 
+### InformationPopup.IsProgressRunningProperty
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+
+### InformationPopup.TitleProperty
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+
+### InformationPopup.TextProperty
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+
+### InformationPopup.BottomButtonProperty
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+
 ### InformationPopup.IsProgressRunning
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
 
 ### InformationPopup.Title
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
 
@@ -647,6 +684,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconBottomButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconAndTextBottomButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnProcessLongTextButtonClicked(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
  - WearableUIGallery.TC.TCPerformance / Void StopCheckFps(System.Object, System.EventArgs)
@@ -655,6 +693,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCInformationPopup / Void OnTitleTextButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconBottomButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconAndTextBottomButtonClicked(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
  - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
 
@@ -829,4 +868,3 @@ There are no newly defined members in this type.
 ----
 
 This document was created at https://github.com/idkiller/UsageRateTool.git
- 
