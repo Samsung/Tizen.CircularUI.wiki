@@ -1,4 +1,4 @@
-public API has used 117 / 173
+public API has used 119 / 173
 
 ## ActionButtonItem
 
@@ -14,7 +14,7 @@ public API has used 117 / 173
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | DisplayStyleProperty                                                  | 3          |
-| Property    | CheckDisplayStyle | DisplayStyle                                                          | 1          |
+| Property    | CheckDisplayStyle | DisplayStyle                                                          | 2          |
 
 ## CircleDateTimeSelector
 
@@ -251,19 +251,19 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ContentProperty                                                       | 0          |
+| StaticField | BindableProperty  | ContentProperty                                                       | 1          |
 | StaticField | BindableProperty  | TitleProperty                                                         | 1          |
 | StaticField | BindableProperty  | TextProperty                                                          | 1          |
-| StaticField | BindableProperty  | FirstButtonProperty                                                   | 1          |
-| StaticField | BindableProperty  | SecondButtonProperty                                                  | 1          |
+| StaticField | BindableProperty  | FirstButtonProperty                                                   | 2          |
+| StaticField | BindableProperty  | SecondButtonProperty                                                  | 2          |
 | Property    | View              | Content                                                               | 1          |
-| Property    | String            | Title                                                                 | 1          |
-| Property    | String            | Text                                                                  | 0          |
-| Property    | MenuItem          | FirstButton                                                           | 8          |
-| Property    | MenuItem          | SecondButton                                                          | 8          |
+| Property    | String            | Title                                                                 | 2          |
+| Property    | String            | Text                                                                  | 1          |
+| Property    | MenuItem          | FirstButton                                                           | 9          |
+| Property    | MenuItem          | SecondButton                                                          | 9          |
 | Method      | Void              | Show( )                                                               | 7          |
-| Method      | Void              | Dismiss( )                                                            | 10         |
-| Event       | EventHandler      | BackButtonPressed                                                     | 2          |
+| Method      | Void              | Dismiss( )                                                            | 11         |
+| Event       | EventHandler      | BackButtonPressed                                                     | 3          |
 ----
 
 ## API Cross references
@@ -286,6 +286,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCheck / Void InitializeComponent()
 
 ### Check.DisplayStyle
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### CircleDateTimeSelector.ValueTypeProperty
@@ -849,6 +850,9 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPage / Void OnRemove2(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPage / Void OnRemove2(System.Object, System.EventArgs)
 
+### TwoButtonPopup.ContentProperty
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+
 ### TwoButtonPopup.TitleProperty
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
@@ -857,14 +861,20 @@ There are no newly defined members in this type.
 
 ### TwoButtonPopup.FirstButtonProperty
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.SecondButtonProperty
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.Content
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.Title
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+
+### TwoButtonPopup.Text
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.FirstButton
@@ -873,7 +883,8 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightOnlyClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnLeftNoIconClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightNoIconClicked(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightJpgIconClicked(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
@@ -883,7 +894,8 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightOnlyClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnLeftNoIconClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightNoIconClicked(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightJpgIconClicked(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
@@ -897,18 +909,20 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightJpgIconClicked(System.Object, System.EventArgs)
 
 ### TwoButtonPopup.Dismiss( )
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_5()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_6()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_7()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_8()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_9()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_10()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_1(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_11()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_12()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__8_2(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_10()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_11()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_12()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_13()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_14()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_15()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_16()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_17()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_2(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_3(System.Object, System.EventArgs)
 
 ### TwoButtonPopup.BackButtonPressed
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
@@ -916,3 +930,4 @@ There are no newly defined members in this type.
 ----
 
 This document was created at https://github.com/idkiller/UsageRateTool.git
+ 
