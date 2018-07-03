@@ -1,4 +1,4 @@
-public API has used 119 / 173
+public API has used 138 / 173
 
 ## ActionButtonItem
 
@@ -20,28 +20,28 @@ public API has used 119 / 173
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | MarkerColorProperty                                                   | 0          |
-| StaticField | BindableProperty  | ValueTypeProperty                                                     | 1          |
-| StaticField | BindableProperty  | DateTimeProperty                                                      | 0          |
+| StaticField | BindableProperty  | MarkerColorProperty                                                   | 1          |
+| StaticField | BindableProperty  | ValueTypeProperty                                                     | 2          |
+| StaticField | BindableProperty  | DateTimeProperty                                                      | 1          |
 | StaticField | BindableProperty  | MaximumDateProperty                                                   | 1          |
 | StaticField | BindableProperty  | MinimumDateProperty                                                   | 1          |
-| StaticField | BindableProperty  | IsVisibleOfYearProperty                                               | 0          |
-| StaticField | BindableProperty  | IsVisibleOfMonthProperty                                              | 0          |
-| StaticField | BindableProperty  | IsVisibleOfDateProperty                                               | 1          |
-| StaticField | BindableProperty  | IsVisibleOfHourProperty                                               | 0          |
-| StaticField | BindableProperty  | IsVisibleOfMinuteProperty                                             | 0          |
-| StaticField | BindableProperty  | IsVisibleOfAmPmProperty                                               | 0          |
-| Property    | Color             | MarkerColor                                                           | 0          |
-| Property    | DateTimeType      | ValueType                                                             | 0          |
-| Property    | DateTime          | DateTime                                                              | 0          |
-| Property    | DateTime          | MaximumDate                                                           | 0          |
-| Property    | DateTime          | MinimumDate                                                           | 0          |
-| Property    | Boolean           | IsVisibleOfYear                                                       | 0          |
-| Property    | Boolean           | IsVisibleOfMonth                                                      | 0          |
-| Property    | Boolean           | IsVisibleOfDate                                                       | 0          |
-| Property    | Boolean           | IsVisibleOfHour                                                       | 0          |
-| Property    | Boolean           | IsVisibleOfMinute                                                     | 0          |
-| Property    | Boolean           | IsVisibleOfAmPm                                                       | 0          |
+| StaticField | BindableProperty  | IsVisibleOfYearProperty                                               | 1          |
+| StaticField | BindableProperty  | IsVisibleOfMonthProperty                                              | 1          |
+| StaticField | BindableProperty  | IsVisibleOfDateProperty                                               | 2          |
+| StaticField | BindableProperty  | IsVisibleOfHourProperty                                               | 1          |
+| StaticField | BindableProperty  | IsVisibleOfMinuteProperty                                             | 1          |
+| StaticField | BindableProperty  | IsVisibleOfAmPmProperty                                               | 1          |
+| Property    | Color             | MarkerColor                                                           | 1          |
+| Property    | DateTimeType      | ValueType                                                             | 3          |
+| Property    | DateTime          | DateTime                                                              | 6          |
+| Property    | DateTime          | MaximumDate                                                           | 2          |
+| Property    | DateTime          | MinimumDate                                                           | 2          |
+| Property    | Boolean           | IsVisibleOfYear                                                       | 1          |
+| Property    | Boolean           | IsVisibleOfMonth                                                      | 1          |
+| Property    | Boolean           | IsVisibleOfDate                                                       | 1          |
+| Property    | Boolean           | IsVisibleOfHour                                                       | 1          |
+| Property    | Boolean           | IsVisibleOfMinute                                                     | 1          |
+| Property    | Boolean           | IsVisibleOfAmPm                                                       | 1          |
 
 ## CircleListView
 
@@ -52,10 +52,10 @@ There are no newly defined members in this type.
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | ActionButtonProperty                                                  | 2          |
-| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 20         |
+| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 21         |
 | Property    | IList`1           | CircleSurfaceItems                                                    | 12         |
 | Property    | ActionButtonItem  | ActionButton                                                          | 4          |
-| Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 35         |
+| Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 36         |
 | Method      | Void              | OnBindingContextChanged( )                                            | 0          |
 
 ## CirclePageNotFoundException
@@ -108,7 +108,7 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 8          |
+| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 12         |
 | Method      | IRotaryFocusable  | GetRotaryFocusObject( BindableObject obj )                            | 0          |
 | Method      | Void              | SetRotaryFocusObject( BindableObject obj IRotaryFocusable focusable ) | 0          |
 | Method      | Void              | OnAttachedTo( Page page )                                             | 0          |
@@ -221,7 +221,7 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| Property    | Boolean           | IsClockwise                                                           | 3          |
+| Property    | Boolean           | IsClockwise                                                           | 4          |
 
 ## SelectedEventArgs
 
@@ -242,7 +242,7 @@ There are no newly defined members in this type.
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | FirstButtonProperty                                                   | 2          |
 | StaticField | BindableProperty  | SecondButtonProperty                                                  | 2          |
-| StaticField | BindableProperty  | OverlapProperty                                                       | 0          |
+| StaticField | BindableProperty  | OverlapProperty                                                       | 1          |
 | Property    | Boolean           | Overlap                                                               | 2          |
 | Property    | MenuItem          | FirstButton                                                           | 3          |
 | Property    | MenuItem          | SecondButton                                                          | 3          |
@@ -251,18 +251,18 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ContentProperty                                                       | 1          |
-| StaticField | BindableProperty  | TitleProperty                                                         | 1          |
+| StaticField | BindableProperty  | ContentProperty                                                       | 2          |
+| StaticField | BindableProperty  | TitleProperty                                                         | 2          |
 | StaticField | BindableProperty  | TextProperty                                                          | 1          |
 | StaticField | BindableProperty  | FirstButtonProperty                                                   | 2          |
-| StaticField | BindableProperty  | SecondButtonProperty                                                  | 2          |
+| StaticField | BindableProperty  | SecondButtonProperty                                                  | 3          |
 | Property    | View              | Content                                                               | 1          |
 | Property    | String            | Title                                                                 | 2          |
 | Property    | String            | Text                                                                  | 1          |
 | Property    | MenuItem          | FirstButton                                                           | 9          |
 | Property    | MenuItem          | SecondButton                                                          | 9          |
 | Method      | Void              | Show( )                                                               | 7          |
-| Method      | Void              | Dismiss( )                                                            | 11         |
+| Method      | Void              | Dismiss( )                                                            | 12         |
 | Event       | EventHandler      | BackButtonPressed                                                     | 3          |
 ----
 
@@ -286,11 +286,18 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCheck / Void InitializeComponent()
 
 ### Check.DisplayStyle
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
+### CircleDateTimeSelector.MarkerColorProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+
 ### CircleDateTimeSelector.ValueTypeProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+
+### CircleDateTimeSelector.DateTimeProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
 
 ### CircleDateTimeSelector.MaximumDateProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
@@ -298,8 +305,66 @@ There are no newly defined members in this type.
 ### CircleDateTimeSelector.MinimumDateProperty
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
 
+### CircleDateTimeSelector.IsVisibleOfYearProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+
+### CircleDateTimeSelector.IsVisibleOfMonthProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+
 ### CircleDateTimeSelector.IsVisibleOfDateProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+
+### CircleDateTimeSelector.IsVisibleOfHourProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+
+### CircleDateTimeSelector.IsVisibleOfMinuteProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+
+### CircleDateTimeSelector.IsVisibleOfAmPmProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+
+### CircleDateTimeSelector.MarkerColor
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.ValueType
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.DateTime
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.MaximumDate
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.MinimumDate
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.IsVisibleOfYear
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.IsVisibleOfMonth
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.IsVisibleOfDate
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.IsVisibleOfHour
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.IsVisibleOfMinute
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
+
+### CircleDateTimeSelector.IsVisibleOfAmPm
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_1(System.Object, System.EventArgs)
 
 ### CirclePage.ActionButtonProperty
  - WearableUIGallery.TC.TCActionButton / Void InitializeComponent()
@@ -307,6 +372,7 @@ There are no newly defined members in this type.
 
 ### CirclePage.RotaryFocusObjectProperty
  - WearableUIGallery.App / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleListView / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleScroller / Void InitializeComponent()
@@ -349,6 +415,7 @@ There are no newly defined members in this type.
 
 ### CirclePage.RotaryFocusObject
  - WearableUIGallery.App / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleListView / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleScroller / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
@@ -469,6 +536,10 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT3(System.Object, Xamarin.Forms.ValueChangedEventArgs)
 
 ### CircleSurfaceEffectBehavior.RotaryFocusObjectProperty
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_2()
+ - WearableUIGallery.TC.TCCircleDateTimeSelector / Void <.ctor>b__2_3()
  - WearableUIGallery.TC.TCInformationPopup / Void InitializeComponent()
  - WearableUIGallery.TC.TCInformationPopup / Void InitializeComponent()
  - WearableUIGallery.TC.TCListAppender / Void InitializeComponent()
@@ -700,45 +771,45 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
 
 ### InformationPopup.IsProgressRunningProperty
- - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__16_0()
 
 ### InformationPopup.TitleProperty
- - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__16_0()
 
 ### InformationPopup.TextProperty
- - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__16_0()
 
 ### InformationPopup.BottomButtonProperty
- - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__12_0()
+ - WearableUIGallery.TC.TCInformationPopup / Boolean <OnProcessButtonClicked>b__16_0()
 
 ### InformationPopup.IsProgressRunning
- - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
+ - WearableUIGallery.TC.TCInformationPopup / Void createProgressPopup()
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__16_1()
 
 ### InformationPopup.Title
- - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
+ - WearableUIGallery.TC.TCInformationPopup / Void createTextButtonPopup()
+ - WearableUIGallery.TC.TCInformationPopup / Void createProgressPopup()
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__16_1()
 
 ### InformationPopup.Text
+ - WearableUIGallery.TC.TCInformationPopup / Void createTextButtonPopup()
+ - WearableUIGallery.TC.TCInformationPopup / Void createProgressPopup()
  - WearableUIGallery.TC.TCInformationPopup / Void OnTextButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnLongTextButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnTitleTextButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconBottomButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconAndTextBottomButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnProcessLongTextButtonClicked(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__16_1()
  - WearableUIGallery.TC.TCPerformance / Void StopCheckFps(System.Object, System.EventArgs)
 
 ### InformationPopup.BottomButton
+ - WearableUIGallery.TC.TCInformationPopup / Void createTextButtonPopup()
+ - WearableUIGallery.TC.TCInformationPopup / Void createTextButtonPopup()
  - WearableUIGallery.TC.TCInformationPopup / Void OnTitleTextButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconBottomButtonClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCInformationPopup / Void OnIconAndTextBottomButtonClicked(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__12_1()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
+ - WearableUIGallery.TC.TCInformationPopup / Void <OnProcessButtonClicked>b__16_1()
 
 ### InformationPopup.Show( )
  - WearableUIGallery.TC.TCInformationPopup / Void OnTextButtonClicked(System.Object, System.EventArgs)
@@ -751,19 +822,19 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCPerformance / Void StopCheckFps(System.Object, System.EventArgs)
 
 ### InformationPopup.Dismiss( )
- - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__6_0(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__6_4()
- - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__6_5()
- - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__6_6()
- - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__6_1(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__6_2(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__6_3(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__7_0()
+ - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__7_1()
+ - WearableUIGallery.TC.TCInformationPopup / Void <.ctor>b__7_2()
+ - WearableUIGallery.TC.TCInformationPopup / Void <createTextPopup>b__8_0(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCInformationPopup / Void <createTextButtonPopup>b__9_0(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCInformationPopup / Void <createTextButtonPopup>b__9_1(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCInformationPopup / Void <createProgressPopup>b__10_0(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCPerformance / Void <.ctor>b__17_0(System.Object, System.EventArgs)
 
 ### InformationPopup.BackButtonPressed
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
- - WearableUIGallery.TC.TCInformationPopup / Void .ctor()
+ - WearableUIGallery.TC.TCInformationPopup / Void createTextPopup()
+ - WearableUIGallery.TC.TCInformationPopup / Void createTextButtonPopup()
+ - WearableUIGallery.TC.TCInformationPopup / Void createProgressPopup()
  - WearableUIGallery.TC.TCPerformance / Void .ctor()
 
 ### Radio.ValueProperty
@@ -815,6 +886,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
 
 ### RotaryEventArgs.IsClockwise
+ - WearableUIGallery.TC.LabelColorRotaryProxy / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
  - WearableUIGallery.TC.RotaryFocusImage / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
  - WearableUIGallery.TC.RotaryFocusProxy / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
@@ -836,6 +908,9 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCListAppender / Void InitializeComponent()
  - WearableUIGallery.TC.TCTwoButtonPage / Void InitializeComponent()
 
+### TwoButtonPage.OverlapProperty
+ - WearableUIGallery.TC.TCTwoButtonPage / Void ToggleOverlap(System.Object, System.EventArgs)
+
 ### TwoButtonPage.Overlap
  - WearableUIGallery.TC.TCTwoButtonPage / Void ToggleOverlap(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPage / Void ToggleOverlap(System.Object, System.EventArgs)
@@ -851,53 +926,56 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPage / Void OnRemove2(System.Object, System.EventArgs)
 
 ### TwoButtonPopup.ContentProperty
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Boolean <OnLeftOnlyClicked>b__17_0()
 
 ### TwoButtonPopup.TitleProperty
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Boolean <OnLeftOnlyClicked>b__17_0()
 
 ### TwoButtonPopup.TextProperty
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
 
 ### TwoButtonPopup.FirstButtonProperty
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup2()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
 
 ### TwoButtonPopup.SecondButtonProperty
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup2()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Boolean <OnLeftOnlyClicked>b__17_0()
 
 ### TwoButtonPopup.Content
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
 
 ### TwoButtonPopup.Title
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup2()
 
 ### TwoButtonPopup.Text
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup2()
 
 ### TwoButtonPopup.FirstButton
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup2()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnTwoButtonTextClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnLeftOnlyClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightOnlyClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnLeftNoIconClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightNoIconClicked(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.SecondButton
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup2()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnTwoButtonTextClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnLeftOnlyClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightOnlyClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnLeftNoIconClicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightNoIconClicked(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
 
 ### TwoButtonPopup.Show( )
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnTwoButtonTextClicked(System.Object, System.EventArgs)
@@ -909,25 +987,25 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCTwoButtonPopup / Void OnRightJpgIconClicked(System.Object, System.EventArgs)
 
 ### TwoButtonPopup.Dismiss( )
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_10()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_11()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_12()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_13()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_14()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_15()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_1(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_16()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_17()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_2(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__10_3(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__11_0()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__11_1()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__11_2()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <.ctor>b__11_3()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <createPopup2>b__13_3()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <createPopup2>b__13_4()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <createPopup2>b__13_0(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <createPopup3>b__14_3()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <createPopup3>b__14_4()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <createPopup3>b__14_0(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void <OnLeftOnlyClicked>b__17_1()
+ - WearableUIGallery.TC.<>c__DisplayClass12_0 / Void <createPopup1>b__1(System.Object, System.EventArgs)
 
 ### TwoButtonPopup.BackButtonPressed
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
- - WearableUIGallery.TC.TCTwoButtonPopup / Void .ctor()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup1()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup2()
+ - WearableUIGallery.TC.TCTwoButtonPopup / Void createPopup3()
 
 
 ----
 
 This document was created at https://github.com/idkiller/UsageRateTool.git
- 
