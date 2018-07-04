@@ -1,4 +1,4 @@
-public API has used 138 / 173
+public API has used 138 / 141
 
 ## ActionButtonItem
 
@@ -56,7 +56,6 @@ There are no newly defined members in this type.
 | Property    | IList`1           | CircleSurfaceItems                                                    | 12         |
 | Property    | ActionButtonItem  | ActionButton                                                          | 4          |
 | Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 36         |
-| Method      | Void              | OnBindingContextChanged( )                                            | 0          |
 
 ## CirclePageNotFoundException
 
@@ -88,10 +87,7 @@ There are no newly defined members in this type.
 
 ## CircleStackLayout
 
-| Category    | Type              | Name                                                                  | References |
-| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| Method      | Void              | LayoutChildren( Double x Double y Double width Double height )        | 0          |
-| Method      | SizeRequest       | OnMeasure( Double widthConstraint Double heightConstraint )           | 0          |
+There are no newly defined members in this type.
 
 ## CircleStepper
 
@@ -111,8 +107,6 @@ There are no newly defined members in this type.
 | StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 12         |
 | Method      | IRotaryFocusable  | GetRotaryFocusObject( BindableObject obj )                            | 0          |
 | Method      | Void              | SetRotaryFocusObject( BindableObject obj IRotaryFocusable focusable ) | 0          |
-| Method      | Void              | OnAttachedTo( Page page )                                             | 0          |
-| Method      | Void              | OnDetachingFrom( Page page )                                          | 0          |
 
 ## CircleSurfaceItem
 
@@ -176,14 +170,10 @@ There are no newly defined members in this type.
 | Property    | Boolean           | Visibility                                                            | 2          |
 | Property    | PositionOption    | PositionOption                                                        | 9          |
 | Property    | Point             | Offset                                                                | 4          |
-| Method      | Void              | OnAttachedTo( View view )                                             | 0          |
-| Method      | Void              | OnDetachingFrom( View view )                                          | 0          |
 
 ## IndexPage
 
-| Category    | Type              | Name                                                                  | References |
-| ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| Method      | ContentPage       | CreateDefault( Object item )                                          | 0          |
+There are no newly defined members in this type.
 
 ## InformationPopup
 
