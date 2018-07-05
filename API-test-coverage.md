@@ -1,4 +1,4 @@
-public API has used 138 / 141
+public API has used 140 / 142
 
 ## ActionButtonItem
 
@@ -52,10 +52,10 @@ There are no newly defined members in this type.
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
 | StaticField | BindableProperty  | ActionButtonProperty                                                  | 2          |
-| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 21         |
+| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 22         |
 | Property    | IList`1           | CircleSurfaceItems                                                    | 12         |
 | Property    | ActionButtonItem  | ActionButton                                                          | 4          |
-| Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 36         |
+| Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 37         |
 
 ## CirclePageNotFoundException
 
@@ -161,15 +161,15 @@ There are no newly defined members in this type.
 | StaticField | BindableProperty  | VisibilityProperty                                                    | 3          |
 | StaticField | BindableProperty  | PositionOptionProperty                                                | 2          |
 | StaticField | BindableProperty  | OffsetProperty                                                        | 1          |
-| Property    | String            | AcceptText                                                            | 1          |
-| Property    | ICommand          | AcceptCommand                                                         | 1          |
+| Property    | String            | AcceptText                                                            | 2          |
+| Property    | ICommand          | AcceptCommand                                                         | 2          |
 | Property    | Object            | AcceptCommandParameter                                                | 2          |
-| Property    | String            | CancelText                                                            | 1          |
-| Property    | ICommand          | CancelCommand                                                         | 1          |
+| Property    | String            | CancelText                                                            | 2          |
+| Property    | ICommand          | CancelCommand                                                         | 2          |
 | Property    | Object            | CancelCommandParameter                                                | 2          |
-| Property    | Boolean           | Visibility                                                            | 2          |
-| Property    | PositionOption    | PositionOption                                                        | 9          |
-| Property    | Point             | Offset                                                                | 4          |
+| Property    | Boolean           | Visibility                                                            | 4          |
+| Property    | PositionOption    | PositionOption                                                        | 12         |
+| Property    | Point             | Offset                                                                | 5          |
 
 ## IndexPage
 
@@ -217,7 +217,8 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| Property    | Boolean           | Value                                                                 | 0          |
+| Property    | String            | Value                                                                 | 2          |
+| Property    | Boolean           | IsSelected                                                            | 2          |
 
 ## Toast
 
@@ -375,6 +376,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleSurfaceItemList / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup3 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
@@ -430,6 +432,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleSurfaceItemList / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup3 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
@@ -721,9 +724,11 @@ There are no newly defined members in this type.
 
 ### ContextPopupEffectBehavior.AcceptText
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.AcceptCommand
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.AcceptCommandParameter
  - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_0()
@@ -731,9 +736,11 @@ There are no newly defined members in this type.
 
 ### ContextPopupEffectBehavior.CancelText
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.CancelCommand
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.CancelCommandParameter
  - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_1()
@@ -742,8 +749,12 @@ There are no newly defined members in this type.
 ### ContextPopupEffectBehavior.Visibility
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickButton(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.PositionOption
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
@@ -753,9 +764,11 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.Offset
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
+ - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
@@ -881,6 +894,14 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.RotaryFocusImage / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
  - WearableUIGallery.TC.RotaryFocusProxy / Void Rotate(Tizen.Wearable.CircularUI.Forms.RotaryEventArgs)
 
+### SelectedEventArgs.Value
+ - WearableUIGallery.TC.TCRadioListView / Void OnSelected(System.Object, Tizen.Wearable.CircularUI.Forms.SelectedEventArgs)
+ - WearableUIGallery.TC.TCRadioStackLayout / Void OnSelected(System.Object, Tizen.Wearable.CircularUI.Forms.SelectedEventArgs)
+
+### SelectedEventArgs.IsSelected
+ - WearableUIGallery.TC.TCRadioListView / Void OnSelected(System.Object, Tizen.Wearable.CircularUI.Forms.SelectedEventArgs)
+ - WearableUIGallery.TC.TCRadioStackLayout / Void OnSelected(System.Object, Tizen.Wearable.CircularUI.Forms.SelectedEventArgs)
+
 ### Toast.DisplayText( String text Int32 duration )
  - WearableUIGallery.TC.TCToast / Void OnButton1Clicked(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCToast / Void OnButton2Clicked(System.Object, System.EventArgs)
@@ -999,3 +1020,4 @@ There are no newly defined members in this type.
 ----
 
 This document was created at https://github.com/idkiller/UsageRateTool.git
+ 
