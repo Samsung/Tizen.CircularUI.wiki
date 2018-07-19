@@ -1,4 +1,4 @@
-public API has used 140 / 142
+public API has used 142 / 144
 
 ## ActionButtonItem
 
@@ -51,9 +51,9 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | ActionButtonProperty                                                  | 2          |
-| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 22         |
-| Property    | IList`1           | CircleSurfaceItems                                                    | 12         |
+| StaticField | BindableProperty  | ActionButtonProperty                                                  | 89         |
+| StaticField | BindableProperty  | RotaryFocusObjectProperty                                             | 109        |
+| Property    | IList`1           | CircleSurfaceItems                                                    | 41         |
 | Property    | ActionButtonItem  | ActionButton                                                          | 4          |
 | Property    | IRotaryFocusable  | RotaryFocusObject                                                     | 37         |
 
@@ -96,9 +96,11 @@ There are no newly defined members in this type.
 | StaticField | BindableProperty  | MarkerColorProperty                                                   | 10         |
 | StaticField | BindableProperty  | MarkerLineWidthProperty                                               | 3          |
 | StaticField | BindableProperty  | LabelFormatProperty                                                   | 1          |
+| StaticField | BindableProperty  | TitleProperty                                                         | 2          |
 | Property    | Color             | MarkerColor                                                           | 3          |
 | Property    | Int32             | MarkerLineWidth                                                       | 2          |
 | Property    | String            | LabelFormat                                                           | 1          |
+| Property    | String            | Title                                                                 | 1          |
 
 ## CircleSurfaceEffectBehavior
 
@@ -152,23 +154,23 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | AcceptTextProperty                                                    | 2          |
-| StaticField | BindableProperty  | AcceptCommandProperty                                                 | 2          |
-| StaticField | BindableProperty  | AcceptCommandParameterProperty                                        | 1          |
-| StaticField | BindableProperty  | CancelTextProperty                                                    | 2          |
-| StaticField | BindableProperty  | CancelCommandProperty                                                 | 2          |
-| StaticField | BindableProperty  | CancelCommandParameterProperty                                        | 1          |
-| StaticField | BindableProperty  | VisibilityProperty                                                    | 3          |
-| StaticField | BindableProperty  | PositionOptionProperty                                                | 2          |
-| StaticField | BindableProperty  | OffsetProperty                                                        | 1          |
-| Property    | String            | AcceptText                                                            | 2          |
-| Property    | ICommand          | AcceptCommand                                                         | 2          |
+| StaticField | BindableProperty  | AcceptTextProperty                                                    | 6          |
+| StaticField | BindableProperty  | AcceptCommandProperty                                                 | 6          |
+| StaticField | BindableProperty  | AcceptCommandParameterProperty                                        | 4          |
+| StaticField | BindableProperty  | CancelTextProperty                                                    | 6          |
+| StaticField | BindableProperty  | CancelCommandProperty                                                 | 6          |
+| StaticField | BindableProperty  | CancelCommandParameterProperty                                        | 4          |
+| StaticField | BindableProperty  | VisibilityProperty                                                    | 7          |
+| StaticField | BindableProperty  | PositionOptionProperty                                                | 6          |
+| StaticField | BindableProperty  | OffsetProperty                                                        | 4          |
+| Property    | String            | AcceptText                                                            | 1          |
+| Property    | ICommand          | AcceptCommand                                                         | 1          |
 | Property    | Object            | AcceptCommandParameter                                                | 2          |
-| Property    | String            | CancelText                                                            | 2          |
-| Property    | ICommand          | CancelCommand                                                         | 2          |
+| Property    | String            | CancelText                                                            | 1          |
+| Property    | ICommand          | CancelCommand                                                         | 1          |
 | Property    | Object            | CancelCommandParameter                                                | 2          |
-| Property    | Boolean           | Visibility                                                            | 4          |
-| Property    | PositionOption    | PositionOption                                                        | 12         |
+| Property    | Boolean           | Visibility                                                            | 2          |
+| Property    | PositionOption    | PositionOption                                                        | 11         |
 | Property    | Point             | Offset                                                                | 5          |
 
 ## IndexPage
@@ -231,9 +233,9 @@ There are no newly defined members in this type.
 
 | Category    | Type              | Name                                                                  | References |
 | ----------- | ----------------- | --------------------------------------------------------------------- | ---------- |
-| StaticField | BindableProperty  | FirstButtonProperty                                                   | 2          |
-| StaticField | BindableProperty  | SecondButtonProperty                                                  | 2          |
-| StaticField | BindableProperty  | OverlapProperty                                                       | 1          |
+| StaticField | BindableProperty  | FirstButtonProperty                                                   | 8          |
+| StaticField | BindableProperty  | SecondButtonProperty                                                  | 8          |
+| StaticField | BindableProperty  | OverlapProperty                                                       | 7          |
 | Property    | Boolean           | Overlap                                                               | 2          |
 | Property    | MenuItem          | FirstButton                                                           | 3          |
 | Property    | MenuItem          | SecondButton                                                          | 3          |
@@ -359,45 +361,248 @@ There are no newly defined members in this type.
 
 ### CirclePage.ActionButtonProperty
  - WearableUIGallery.TC.TCActionButton / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.ActionButtonItem get_ActionButton()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_ActionButton(Tizen.Wearable.CircularUI.Forms.ActionButtonItem)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
 
 ### CirclePage.RotaryFocusObjectProperty
  - WearableUIGallery.App / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
  - WearableUIGallery.TC.TCCircleListView / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleScroller / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleStepper / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleStepper2 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleStepper3 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleStepper4 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleStepperList / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCircleSurfaceItemList / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup3 / Void InitializeComponent()
- - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - WearableUIGallery.TC.TCIndexPageList / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCRadioListView / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
  - WearableUIGallery.TC.TCViewCell / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Tizen.Wearable.CircularUI.Forms.IRotaryFocusable get_RotaryFocusObject()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void set_RotaryFocusObject(Tizen.Wearable.CircularUI.Forms.IRotaryFocusable)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void .cctor()
 
 ### CirclePage.CircleSurfaceItems
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
  - WearableUIGallery.TC.TCCirclePage / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
  - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem1 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
  - WearableUIGallery.TC.TCCircleProgressBarSurfaceItem2 / Void .ctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
  - WearableUIGallery.TC.TCCircleSliderSurfaceItem1 / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
  - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
  - WearableUIGallery.TC.TCCircleSliderSurfaceItem2 / Void .ctor()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
  - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCircleSurfaceItems / Void OnClick(System.Object, System.EventArgs)
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
  - WearableUIGallery.TC.TCRotaryFocus / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
+ - Tizen.Wearable.CircularUI.Forms.CirclePage / Void OnBindingContextChanged()
 
 ### CirclePage.ActionButton
  - WearableUIGallery.TC.TCActionButton / Void OnClickEnable(System.Object, System.EventArgs)
@@ -432,8 +637,8 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCircleSurfaceItemList / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup3 / Void InitializeComponent()
- - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopupList / Void InitializeComponent()
+ - WearableUIGallery.TC.TCIndexPageList / Void InitializeComponent()
  - WearableUIGallery.TC.TCIRotaryEventReceiver / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioList / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioListView / Void InitializeComponent()
@@ -516,6 +721,10 @@ There are no newly defined members in this type.
 ### CircleStepper.LabelFormatProperty
  - WearableUIGallery.TC.TCCircleStepper4 / Void InitializeComponent()
 
+### CircleStepper.TitleProperty
+ - WearableUIGallery.TC.TCCircleStepper3 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCircleStepper3 / Void InitializeComponent()
+
 ### CircleStepper.MarkerColor
  - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT1(System.Object, Xamarin.Forms.ValueChangedEventArgs)
  - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT2(System.Object, Xamarin.Forms.ValueChangedEventArgs)
@@ -527,6 +736,9 @@ There are no newly defined members in this type.
 
 ### CircleStepper.LabelFormat
  - WearableUIGallery.TC.TCCircleStepper2 / Void OnFocusedT3(System.Object, Xamarin.Forms.ValueChangedEventArgs)
+
+### CircleStepper.Title
+ - WearableUIGallery.TC.TCCircleStepper3 / Void OnFocusedSec(System.Object, Xamarin.Forms.ValueChangedEventArgs)
 
 ### CircleSurfaceEffectBehavior.RotaryFocusObjectProperty
  - WearableUIGallery.TC.TCCircleDateTimeSelector / Void InitializeComponent()
@@ -689,46 +901,77 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCirclePage / Void .ctor()
 
 ### ContextPopupEffectBehavior.AcceptTextProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / System.String get_AcceptText()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_AcceptText(System.String)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.AcceptCommandProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / System.Windows.Input.ICommand get_AcceptCommand()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_AcceptCommand(System.Windows.Input.ICommand)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.AcceptCommandParameterProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / System.Object get_AcceptCommandParameter()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_AcceptCommandParameter(System.Object)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.CancelTextProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / System.String get_CancelText()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_CancelText(System.String)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.CancelCommandProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / System.Windows.Input.ICommand get_CancelCommand()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_CancelCommand(System.Windows.Input.ICommand)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.CancelCommandParameterProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / System.Object get_CancelCommandParameter()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_CancelCommandParameter(System.Object)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.VisibilityProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Boolean get_Visibility()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_Visibility(Boolean)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.PositionOptionProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Tizen.Wearable.CircularUI.Forms.PositionOption get_PositionOption()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_PositionOption(Tizen.Wearable.CircularUI.Forms.PositionOption)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
  - WearableUIGallery.TC.TCCtxPopup2 / Void InitializeComponent()
+ - WearableUIGallery.TC.TCCtxPopup4 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.OffsetProperty
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Xamarin.Forms.Point get_Offset()
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void set_Offset(Xamarin.Forms.Point)
+ - Tizen.Wearable.CircularUI.Forms.ContextPopupEffectBehavior / Void .cctor()
  - WearableUIGallery.TC.TCCtxPopup1 / Void InitializeComponent()
 
 ### ContextPopupEffectBehavior.AcceptText
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
- - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.AcceptCommand
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
- - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.AcceptCommandParameter
  - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_0()
@@ -736,11 +979,9 @@ There are no newly defined members in this type.
 
 ### ContextPopupEffectBehavior.CancelText
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
- - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.CancelCommand
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
- - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.CancelCommandParameter
  - WearableUIGallery.TC.TCCtxPopup2 / Void <.ctor>b__0_1()
@@ -749,8 +990,6 @@ There are no newly defined members in this type.
 ### ContextPopupEffectBehavior.Visibility
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickButton(System.Object, System.EventArgs)
- - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.PositionOption
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
@@ -764,7 +1003,6 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickPositionOption(System.Object, System.EventArgs)
  - WearableUIGallery.TC.TCCtxPopup3 / Void makeContextPopupBehavior()
- - WearableUIGallery.TC.TCCtxPopup4 / Void OnClickAttach(System.Object, System.EventArgs)
 
 ### ContextPopupEffectBehavior.Offset
  - WearableUIGallery.TC.TCCtxPopup1 / Void OnClickOffset(System.Object, System.EventArgs)
@@ -841,7 +1079,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCPerformance / Void .ctor()
 
 ### Radio.ValueProperty
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_15 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -850,7 +1088,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
 
 ### Radio.IsSelectedProperty
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_15 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -859,7 +1097,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
 
 ### Radio.GroupNameProperty
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_15 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -880,7 +1118,7 @@ There are no newly defined members in this type.
  - WearableUIGallery.TC.TCRadioStackLayout / Void OnSelected(System.Object, Tizen.Wearable.CircularUI.Forms.SelectedEventArgs)
 
 ### Radio.Selected
- - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_13 / System.Object LoadDataTemplate()
+ - WearableUIGallery.TC.<InitializeComponent>_anonXamlCDataTemplate_15 / System.Object LoadDataTemplate()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
  - WearableUIGallery.TC.TCRadioStackLayout / Void InitializeComponent()
@@ -913,14 +1151,32 @@ There are no newly defined members in this type.
 
 ### TwoButtonPage.FirstButtonProperty
  - WearableUIGallery.TC.TCListAppender / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Xamarin.Forms.MenuItem get_FirstButton()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void set_FirstButton(Xamarin.Forms.MenuItem)
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void .cctor()
  - WearableUIGallery.TC.TCTwoButtonPage / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Xamarin.Forms.MenuItem get_FirstButton()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void set_FirstButton(Xamarin.Forms.MenuItem)
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void .cctor()
 
 ### TwoButtonPage.SecondButtonProperty
  - WearableUIGallery.TC.TCListAppender / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Xamarin.Forms.MenuItem get_SecondButton()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void set_SecondButton(Xamarin.Forms.MenuItem)
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void .cctor()
  - WearableUIGallery.TC.TCTwoButtonPage / Void InitializeComponent()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Xamarin.Forms.MenuItem get_SecondButton()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void set_SecondButton(Xamarin.Forms.MenuItem)
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void .cctor()
 
 ### TwoButtonPage.OverlapProperty
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Boolean get_Overlap()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void set_Overlap(Boolean)
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void .cctor()
  - WearableUIGallery.TC.TCTwoButtonPage / Void ToggleOverlap(System.Object, System.EventArgs)
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Boolean get_Overlap()
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void set_Overlap(Boolean)
+ - Tizen.Wearable.CircularUI.Forms.TwoButtonPage / Void .cctor()
 
 ### TwoButtonPage.Overlap
  - WearableUIGallery.TC.TCTwoButtonPage / Void ToggleOverlap(System.Object, System.EventArgs)
@@ -1020,4 +1276,4 @@ There are no newly defined members in this type.
 ----
 
 This document was created at https://github.com/idkiller/UsageRateTool.git
- 
+
